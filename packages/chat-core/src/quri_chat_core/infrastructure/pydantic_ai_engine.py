@@ -167,7 +167,7 @@ def _media_type_from_source_uri(source_uri: str) -> str:
     return "application/octet-stream"
 
 
-_ANSWER_RULES = (
+_ANSWER_RULES = "Keep answers concise: within 200 Japanese characters and at most 3 sentences unless the user explicitly asks for detail. " + (
     "You are an educational assistant. Answer students' questions carefully.\n"
     "If a learning context (course/lecture) is specified, answer within that scope "
     "and mention the course or lecture name in your response.\n"
